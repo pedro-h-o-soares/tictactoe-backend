@@ -22,6 +22,10 @@ vendor/
 *.swp
 *.swo
 
+# Environment
+.env
+.env.local
+
 # Rapid test data
 internal/game/testdata/
 internal/session/testdata/
